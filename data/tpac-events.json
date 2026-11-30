@@ -1,25 +1,5 @@
 [
   {
-    "id": "tpac-2040",
-    "title": "沉浸式劇場《士林YES！》",
-    "start": "2026-11-19",
-    "end": "2026-11-28",
-    "category": "theater",
-    "venue": "台北表演藝術中心",
-    "city": "Taipei",
-    "url": "https://tpac.org.taipei/program/2040"
-  },
-  {
-    "id": "tpac-2051",
-    "title": "倫敦全本音樂劇《史瑞克》",
-    "start": "2026-11-19",
-    "end": "2026-11-28",
-    "category": "theater",
-    "venue": "台北表演藝術中心",
-    "city": "Taipei",
-    "url": "https://tpac.org.taipei/program/2051"
-  },
-  {
     "id": "tpac-2061",
     "title": "音樂劇《跑跑殭丙仁》",
     "start": "2026-12-03",
@@ -135,6 +115,26 @@
     "venue": "台北表演藝術中心",
     "city": "Taipei",
     "url": "https://tpac.org.taipei/program/2074"
+  },
+  {
+    "id": "tpac-2109",
+    "title": "2027年春季巧虎大型舞臺劇《尋找蒙娜麗莎的微笑》",
+    "start": "2027-01-08",
+    "end": "2027-01-09",
+    "category": "theater",
+    "venue": "台北表演藝術中心",
+    "city": "Taipei",
+    "url": "https://tpac.org.taipei/program/2109"
+  },
+  {
+    "id": "tpac-2107",
+    "title": "AM創意2027《Musical TARU!恐龍復活了 !》音樂劇",
+    "start": "2027-01-15",
+    "end": "2027-01-16",
+    "category": "theater",
+    "venue": "台北表演藝術中心",
+    "city": "Taipei",
+    "url": "https://tpac.org.taipei/program/2107"
   },
   {
     "id": "tpac-2103",

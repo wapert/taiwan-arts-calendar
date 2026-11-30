@@ -1,22 +1,12 @@
 [
   {
-    "id": "ntt-c-DYpZSMBj4Ah",
-    "title": "2026 NTT 遇見巨人—羅伯．勒帕吉╳柏林雷寧廣場劇院《信仰、金錢、戰爭與愛》",
-    "start": "2026-11-27",
-    "end": "2026-11-29",
-    "category": "theater",
-    "venue": "國家歌劇院・中劇院",
-    "city": "Taichung",
-    "url": "https://www.npac-ntt.org/program/events/c-DYpZSMBj4Ah"
-  },
-  {
-    "id": "ntt-c-4TbrkLEPYdy",
-    "title": "歌劇院會員限定《緞帶・繫冬日》耶誕花藝工作坊",
-    "start": "2026-11-29",
+    "id": "ntt-c-uV5ke6AQfS4",
+    "title": "歌劇院會員限定│專題講座│搶先目擊！多重宇宙的首次呈現——《記憶的數位荒原》藝術家趙亭婷解密",
+    "start": "2026-12-02",
     "category": "opera",
-    "venue": "國家歌劇院・凸凸廳",
+    "venue": "國家歌劇院・小劇場",
     "city": "Taichung",
-    "url": "https://www.npac-ntt.org/program/events/c-4TbrkLEPYdy"
+    "url": "https://www.npac-ntt.org/program/events/c-uV5ke6AQfS4"
   },
   {
     "id": "ntt-c-arEFtj3B5le",
@@ -27,6 +17,15 @@
     "venue": "國家歌劇院・大劇院",
     "city": "Taichung",
     "url": "https://www.npac-ntt.org/program/events/c-arEFtj3B5le"
+  },
+  {
+    "id": "ntt-c-SEkv97Gc5s0",
+    "title": "後台導覽",
+    "start": "2026-12-05",
+    "category": "theater",
+    "venue": "國家歌劇院・其他場地",
+    "city": "Taichung",
+    "url": "https://www.npac-ntt.org/program/events/c-SEkv97Gc5s0"
   },
   {
     "id": "ntt-c-ILHnMwZj1YW",
@@ -93,5 +92,104 @@
     "venue": "國家歌劇院・角落沙龍",
     "city": "Taichung",
     "url": "https://www.npac-ntt.org/program/events/c-bTE8sGLQKB0"
+  },
+  {
+    "id": "ntt-c-cPsq4olERNy",
+    "title": "2027 NTT Arts NOVA【大師工作坊】虛實之間：XR展演實驗室",
+    "start": "2027-03-19",
+    "end": "2027-03-21",
+    "category": "workshop",
+    "venue": "國家歌劇院・排練室1",
+    "city": "Taichung",
+    "url": "https://www.npac-ntt.org/program/events/c-cPsq4olERNy"
+  },
+  {
+    "id": "ntt-c-ZKI9D25zUHk",
+    "title": "2027 NTT Arts NOVA 梵松．居彭╳查爾斯．阿亞茲《No Reality Now》",
+    "start": "2027-03-19",
+    "end": "2027-03-21",
+    "category": "theater",
+    "venue": "國家歌劇院・中劇院",
+    "city": "Taichung",
+    "url": "https://www.npac-ntt.org/program/events/c-ZKI9D25zUHk"
+  },
+  {
+    "id": "ntt-c-awGmBAov8gR",
+    "title": "2027 NTT Arts NOVA 電音狂想╳超維度╳江戶未來世《電電樂》",
+    "start": "2027-03-27",
+    "end": "2027-03-28",
+    "category": "theater",
+    "venue": "國家歌劇院・中劇院",
+    "city": "Taichung",
+    "url": "https://www.npac-ntt.org/program/events/c-awGmBAov8gR"
+  },
+  {
+    "id": "ntt-c-OmwdrnIu0Sq",
+    "title": "2027 NTT Arts NOVA Max Cooper 3D沉浸音像《Feeling Is Structure》",
+    "start": "2027-03-27",
+    "category": "theater",
+    "venue": "國家歌劇院・大劇院",
+    "city": "Taichung",
+    "url": "https://www.npac-ntt.org/program/events/c-OmwdrnIu0Sq"
+  },
+  {
+    "id": "ntt-c-4HwSUjKNRdL",
+    "title": "2027 NTT Arts NOVA 愛爾蘭跨界藝術家路克．墨菲《焦土之下》",
+    "start": "2027-04-16",
+    "end": "2027-04-18",
+    "category": "theater",
+    "venue": "國家歌劇院・中劇院",
+    "city": "Taichung",
+    "url": "https://www.npac-ntt.org/program/events/c-4HwSUjKNRdL"
+  },
+  {
+    "id": "ntt-c-52KEfTVQ6hp",
+    "title": "2027 NTT Arts NOVA 布拉瑞揚舞團《我・我們》第三部曲",
+    "start": "2027-04-23",
+    "end": "2027-04-25",
+    "category": "theater",
+    "venue": "國家歌劇院・中劇院",
+    "city": "Taichung",
+    "url": "https://www.npac-ntt.org/program/events/c-52KEfTVQ6hp"
+  },
+  {
+    "id": "ntt-c-BMgxkcKqG5z",
+    "title": "2027 NTT Arts NOVA 趙亭婷《KINGDOM：記憶的數位荒原》",
+    "start": "2027-04-24",
+    "end": "2027-04-25",
+    "category": "theater",
+    "venue": "國家歌劇院・小劇場",
+    "city": "Taichung",
+    "url": "https://www.npac-ntt.org/program/events/c-BMgxkcKqG5z"
+  },
+  {
+    "id": "ntt-c-Gg8RsHDQoJk",
+    "title": "2027 NTT Arts NOVA 亞維儂藝術節╳提亞戈．羅提吉斯《心際效應》",
+    "start": "2027-05-14",
+    "end": "2027-05-16",
+    "category": "theater",
+    "venue": "國家歌劇院・中劇院",
+    "city": "Taichung",
+    "url": "https://www.npac-ntt.org/program/events/c-Gg8RsHDQoJk"
+  },
+  {
+    "id": "ntt-c-Rxd1HzejiaS",
+    "title": "2027 NTT Arts NOVA 新藝計畫 晃晃跨幅町《皺褶的虛數》",
+    "start": "2027-05-28",
+    "end": "2027-05-30",
+    "category": "theater",
+    "venue": "國家歌劇院・小劇場",
+    "city": "Taichung",
+    "url": "https://www.npac-ntt.org/program/events/c-Rxd1HzejiaS"
+  },
+  {
+    "id": "ntt-c-rNJfhxgFszV",
+    "title": "2027 NTT Arts NOVA 真鍋大度╳ELEVENPLAY《Scales of Time》",
+    "start": "2027-05-29",
+    "end": "2027-05-30",
+    "category": "theater",
+    "venue": "國家歌劇院・大劇院",
+    "city": "Taichung",
+    "url": "https://www.npac-ntt.org/program/events/c-rNJfhxgFszV"
   }
 ]

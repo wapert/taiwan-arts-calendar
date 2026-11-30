@@ -1,5 +1,41 @@
 [
   {
+    "id": "taoyuan-2004561",
+    "title": "全球菁英藝術畫院-藝海寰宇：全球菁英創作交流展",
+    "start": "2027-01-02",
+    "category": "exhibition",
+    "venue": "桃園市文化局",
+    "city": "Taoyuan",
+    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=2004561"
+  },
+  {
+    "id": "taoyuan-1999473",
+    "title": "鋒發韻流2026傅狷夫書畫學會會員聯展",
+    "start": "2026-12-09",
+    "category": "exhibition",
+    "venue": "桃園市文化局",
+    "city": "Taoyuan",
+    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1999473"
+  },
+  {
+    "id": "taoyuan-1998982",
+    "title": "2026富岡鐵道藝術生活節「即將抵達—富岡」",
+    "start": "2026-12-05",
+    "category": "exhibition",
+    "venue": "桃園市文化局",
+    "city": "Taoyuan",
+    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1998982"
+  },
+  {
+    "id": "taoyuan-1998929",
+    "title": "「流動的空間—2026水彩的可能桃園水彩藝術展」",
+    "start": "2026-12-04",
+    "category": "exhibition",
+    "venue": "桃園市文化局",
+    "city": "Taoyuan",
+    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1998929"
+  },
+  {
     "id": "taoyuan-1998804",
     "title": "桃園市立桃園高級中等學校第32屆畢業舞展《UNFOLD•盛放》",
     "start": "2026-12-04",
@@ -79,23 +115,5 @@
     "venue": "桃園市文化局",
     "city": "Taoyuan",
     "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1908742"
-  },
-  {
-    "id": "taoyuan-1902484",
-    "title": "國軍聯合樂隊音樂會",
-    "start": "2026-11-26",
-    "category": "classical",
-    "venue": "桃園市文化局",
-    "city": "Taoyuan",
-    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1902484"
-  },
-  {
-    "id": "taoyuan-1902460",
-    "title": "2026 KC STUDIO 年度公演《INCEPTION》",
-    "start": "2026-11-29",
-    "category": "exhibition",
-    "venue": "桃園市文化局",
-    "city": "Taoyuan",
-    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1902460"
   }
 ]

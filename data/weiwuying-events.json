@@ -1,285 +1,5 @@
 [
   {
-    "id": "weiwuying-6a6b0483ef008b00072bd026",
-    "title": "《指揮大師提勒曼 與 柏林國家歌劇院管弦樂團》",
-    "start": "2026-11-24",
-    "category": "classical",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://ticket.mna.com.tw/UTK0201_?PRODUCT_ID=P1ETF1DF"
-  },
-  {
-    "id": "weiwuying-6a59c22889f59900078c5429",
-    "title": "《風華年代：鷲見惠理子與方圓之間的音樂盛宴》",
-    "start": "2026-11-24",
-    "category": "classical",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1DKZJA9"
-  },
-  {
-    "id": "weiwuying-6a1ce6997b4519000777aaf5",
-    "title": "2026【探索管風琴音樂】8-12月",
-    "start": "2026-08-19",
-    "end": "2026-12-23",
-    "category": "classical",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6a1ce6997b4519000777aaf5?lang=zh"
-  },
-  {
-    "id": "weiwuying-6a869ff536422a00083002c7",
-    "title": "《2026黃品潔大提琴獨奏會》",
-    "start": "2026-11-25",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1F5JGKM"
-  },
-  {
-    "id": "weiwuying-6a55db7023491a0008731929",
-    "title": "河志惠即興肢體工作坊",
-    "start": "2026-11-26",
-    "category": "workshop",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6a55db7023491a0008731929?lang=zh"
-  },
-  {
-    "id": "weiwuying-6ab32e6f86975700088691da",
-    "title": "【2026臺灣舞蹈平台】藝術家創作提案",
-    "start": "2026-11-26",
-    "end": "2026-11-27",
-    "category": "dance",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6ab32e6f86975700088691da?lang=zh"
-  },
-  {
-    "id": "weiwuying-6a55e3be4f2813000703ea25",
-    "title": "泰國傳統舞蹈工作坊",
-    "start": "2026-11-26",
-    "category": "dance",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6a55e3be4f2813000703ea25?lang=zh"
-  },
-  {
-    "id": "weiwuying-6a86a23b36422a0008300369",
-    "title": "2026國立臺南藝術大學音樂學系弦樂團音樂會《弦上的故鄉》",
-    "start": "2026-11-26",
-    "category": "classical",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2089910450669920257"
-  },
-  {
-    "id": "weiwuying-6a6b07214f46b60008a15eab",
-    "title": "「節目異動」《聲界漫遊：從聖詠到當代 》",
-    "start": "2026-11-26",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2082728853642915841"
-  },
-  {
-    "id": "weiwuying-69afd56bf1151f0007a5d407",
-    "title": "2026臺灣舞蹈記憶地圖—舞蹈書寫工作坊",
-    "start": "2026-04-11",
-    "end": "2026-11-29",
-    "category": "dance",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/69afd56bf1151f0007a5d407?lang=zh"
-  },
-  {
-    "id": "weiwuying-6a94f46b09ea090008f26770",
-    "title": "《聲琴樂語 VII》",
-    "start": "2026-11-27",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2098255075466424321"
-  },
-  {
-    "id": "weiwuying-6a4cb505fc09f2000842d801",
-    "title": "極地之光管弦樂團《德意志浪漫交響》",
-    "start": "2026-11-27",
-    "category": "classical",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2064988549014851585"
-  },
-  {
-    "id": "weiwuying-69c3a13b125d0700076052a3",
-    "title": "【2026臺灣舞蹈平台】身體處方 莊博翔《㒩》",
-    "start": "2026-11-27",
-    "end": "2026-11-28",
-    "category": "dance",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2051882888425672705"
-  },
-  {
-    "id": "weiwuying-69c39d2f1e6a9400071a8042",
-    "title": "【2026臺灣舞蹈平台】《永動城市》滯留島舞蹈劇場＆Kinetic Light＆ONIKHO",
-    "start": "2026-11-27",
-    "end": "2026-11-28",
-    "category": "dance",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2051630316556447745"
-  },
-  {
-    "id": "weiwuying-69c3a71e125d0700076053b0",
-    "title": "【2026臺灣舞蹈平台】安娜琪舞蹈劇場 《Second Body》",
-    "start": "2026-11-27",
-    "end": "2026-11-28",
-    "category": "dance",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2051618495298912257"
-  },
-  {
-    "id": "weiwuying-69c3ac8ee131c800074ab57e",
-    "title": "【2026臺灣舞蹈平台】孔坎•朗莎旺《茉莉•獻舞》",
-    "start": "2026-11-28",
-    "end": "2026-11-29",
-    "category": "dance",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2051640974933028865"
-  },
-  {
-    "id": "weiwuying-6a9e7cf611c24a000810f119",
-    "title": "《永動城市》觸感導覽",
-    "start": "2026-11-28",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6a9e7cf611c24a000810f119?lang=zh"
-  },
-  {
-    "id": "weiwuying-6a4c5fb47fbab00007d48756",
-    "title": "「世界中的光環舞集」—重探編創與巡演的軌跡講座",
-    "start": "2026-11-28",
-    "category": "workshop",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6a4c5fb47fbab00007d48756?lang=zh"
-  },
-  {
-    "id": "weiwuying-6a9fccdc8979e70007e9ba41",
-    "title": "【2026 場館友善計畫】《永動城市》共融舞蹈工作坊",
-    "start": "2026-11-22",
-    "end": "2026-11-28",
-    "category": "dance",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6a9fccdc8979e70007e9ba41?lang=zh"
-  },
-  {
-    "id": "weiwuying-6a9690601968db0007758152",
-    "title": "《東西古今．四方遊藝—大鍵琴與絲竹之藝響世界》",
-    "start": "2026-11-28",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2089646348479619073"
-  },
-  {
-    "id": "weiwuying-69c4917b55ff8a0007dc80b4",
-    "title": "【2026臺灣舞蹈平台】微光製造 王宇光《捺撇》",
-    "start": "2026-11-28",
-    "end": "2026-11-29",
-    "category": "dance",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2051636607388942337"
-  },
-  {
-    "id": "weiwuying-69c49d5d55ff8a0007dc8238",
-    "title": "【2026 臺灣舞蹈平台】《身體實驗場：亞洲焦點》",
-    "start": "2026-11-28",
-    "end": "2026-11-29",
-    "category": "dance",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2051590668209029121"
-  },
-  {
-    "id": "weiwuying-6a4b6dab85b28500079a1159",
-    "title": "走過轉向－身體・歌工作坊暨講座",
-    "start": "2026-11-28",
-    "category": "workshop",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6a4b6dab85b28500079a1159?lang=zh"
-  },
-  {
-    "id": "weiwuying-6a6b002def008b00072bcf5c",
-    "title": "《威斯培衛大提琴獨奏會》",
-    "start": "2026-11-28",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2089194355117297665"
-  },
-  {
-    "id": "weiwuying-6a9668df1968db00077578a6",
-    "title": "【2026臺灣舞蹈平台】國際講座－To Dance or Not to Dance: 何謂身體？",
-    "start": "2026-11-29",
-    "category": "dance",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6a9668df1968db00077578a6?lang=zh"
-  },
-  {
-    "id": "weiwuying-6a86a54c9199ab00089d9934",
-    "title": "《絲語．一瞬：一場絲竹的敘事》",
-    "start": "2026-11-29",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2085302668497403905"
-  },
-  {
-    "id": "weiwuying-6ad5ce207a63f600077b3cb6",
-    "title": "衛武營 K-POP Dance Party 主題導覽",
-    "start": "2026-11-29",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6ad5ce207a63f600077b3cb6?lang=zh"
-  },
-  {
-    "id": "weiwuying-6a9938dcd79537000796c3a7",
-    "title": "對位與大師有約系列X-《離開地球90分鐘》",
-    "start": "2026-11-29",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2090423047773200384"
-  },
-  {
-    "id": "weiwuying-6a4b7605ccef7d0007755e80",
-    "title": "滴勾搭・滴勾搭・盪！－追尋佛朗明哥的腳步",
-    "start": "2026-11-29",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6a4b7605ccef7d0007755e80?lang=zh"
-  },
-  {
-    "id": "weiwuying-69dd9586c3aa6c0007ef884b",
-    "title": "【2026 臺灣舞蹈平台】《混種對決》",
-    "start": "2026-11-29",
-    "category": "dance",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/69dd9586c3aa6c0007ef884b?lang=zh"
-  },
-  {
     "id": "weiwuying-6a86abc536422a0008300599",
     "title": "《和鳴In Harmony》2026屏東大學音樂學系教授聯合音樂會",
     "start": "2026-11-30",
@@ -424,6 +144,16 @@
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
     "url": "https://www.opentix.life/event/2084948759163445249"
+  },
+  {
+    "id": "weiwuying-6b091b715373604a97aa5bf7",
+    "title": "衛武營黃昏市集—遇見冬日「聖誕夢」",
+    "start": "2026-11-28",
+    "end": "2026-12-27",
+    "category": "theater",
+    "venue": "衛武營國家藝術文化中心",
+    "city": "Kaohsiung",
+    "url": "https://www.npac-weiwuying.org/programs/6b091b715373604a97aa5bf7?lang=zh"
   },
   {
     "id": "weiwuying-6ab0f1348979e70007f53bab",
@@ -707,6 +437,16 @@
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
     "url": "https://www.opentix.life/event/2064954960502607873"
+  },
+  {
+    "id": "weiwuying-6a1ce6997b4519000777aaf5",
+    "title": "2026【探索管風琴音樂】8-12月",
+    "start": "2026-08-19",
+    "end": "2026-12-23",
+    "category": "classical",
+    "venue": "衛武營國家藝術文化中心",
+    "city": "Kaohsiung",
+    "url": "https://www.npac-weiwuying.org/programs/6a1ce6997b4519000777aaf5?lang=zh"
   },
   {
     "id": "weiwuying-6aa0d5ec8979e70007ead1ab",
@@ -1147,6 +887,24 @@
     "url": "https://www.opentix.life/event/2110924648752168960"
   },
   {
+    "id": "weiwuying-6b07e1c1d511f86f73287776",
+    "title": "阿喀郎汗．舞團—印度古典舞工作坊",
+    "start": "2027-02-17",
+    "category": "classical",
+    "venue": "衛武營國家藝術文化中心",
+    "city": "Kaohsiung",
+    "url": "https://www.npac-weiwuying.org/programs/6b07e1c1d511f86f73287776?lang=zh"
+  },
+  {
+    "id": "weiwuying-6b08e9a95373606a8aaa5336",
+    "title": "阿喀郎汗．舞團—當代舞工作坊",
+    "start": "2027-02-17",
+    "category": "workshop",
+    "venue": "衛武營國家藝術文化中心",
+    "city": "Kaohsiung",
+    "url": "https://www.npac-weiwuying.org/programs/6b08e9a95373606a8aaa5336?lang=zh"
+  },
+  {
     "id": "weiwuying-6abdd8127a63f600076e2c76",
     "title": "【衛武營小時光】恐龍的皮《恐龍木乃伊之復活の小時光》",
     "start": "2027-02-17",
@@ -1254,7 +1012,7 @@
     "category": "dance",
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6ae1dbfe555c1b000866ca04?lang=zh"
+    "url": "https://www.opentix.life/event/2123366322935025665"
   },
   {
     "id": "weiwuying-6acee944869757000895feb0",
@@ -1321,7 +1079,7 @@
     "category": "theater",
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6abf0f417a63f600076e676e?lang=zh"
+    "url": "https://www.opentix.life/event/2123221098614030337"
   },
   {
     "id": "weiwuying-6abf19d87a63f600076e6a28",
@@ -1331,7 +1089,7 @@
     "category": "classical",
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6abf19d87a63f600076e6a28?lang=zh"
+    "url": "https://www.opentix.life/event/2118601152183934977"
   },
   {
     "id": "weiwuying-6abdfe327a63f600076e35ea",
@@ -1368,7 +1126,7 @@
     "category": "theater",
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6abf237c7a63f600076e6cb2?lang=zh"
+    "url": "https://www.opentix.life/event/2119694334019719169"
   },
   {
     "id": "weiwuying-6abf61fa86975700088d6935",
@@ -1377,7 +1135,7 @@
     "category": "classical",
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6abf61fa86975700088d6935?lang=zh"
+    "url": "https://www.opentix.life/event/2119743972801486849"
   },
   {
     "id": "weiwuying-6abf6aca7a63f600076e7cb6",
@@ -1386,7 +1144,7 @@
     "category": "pop",
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6abf6aca7a63f600076e7cb6?lang=zh"
+    "url": "https://www.opentix.life/event/2119069122512646145"
   },
   {
     "id": "weiwuying-6afd54284a72cb51478a5c2e",
@@ -1404,7 +1162,7 @@
     "category": "pop",
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6ac33c7b7a63f6000771f6c5?lang=zh"
+    "url": "https://www.opentix.life/event/2118686204540825600"
   },
   {
     "id": "weiwuying-6ac3455586975700088e4173",
@@ -1413,7 +1171,7 @@
     "category": "pop",
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6ac3455586975700088e4173?lang=zh"
+    "url": "https://www.opentix.life/event/2118669938280157185"
   },
   {
     "id": "weiwuying-6ac34ac87a63f6000771f991",
@@ -1422,7 +1180,7 @@
     "category": "pop",
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6ac34ac87a63f6000771f991?lang=zh"
+    "url": "https://www.opentix.life/event/2118751687095463937"
   },
   {
     "id": "weiwuying-6ac35e6186975700088e4736",
@@ -1431,7 +1189,7 @@
     "category": "pop",
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6ac35e6186975700088e4736?lang=zh"
+    "url": "https://www.opentix.life/event/2118641317203243009"
   },
   {
     "id": "weiwuying-6ac34f2986975700088e441d",
@@ -1440,7 +1198,7 @@
     "category": "pop",
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6ac34f2986975700088e441d?lang=zh"
+    "url": "https://www.opentix.life/event/2118657209157042176"
   },
   {
     "id": "weiwuying-6ae2e3b67af9a80007662c79",
@@ -1458,7 +1216,7 @@
     "category": "classical",
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6ad7081d86975700089a469d?lang=zh"
+    "url": "https://www.opentix.life/event/2120001954041536512"
   },
   {
     "id": "weiwuying-6abe05dd7a63f600076e37ac",
@@ -1477,7 +1235,7 @@
     "category": "theater",
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6ad711187a63f600077b82af?lang=zh"
+    "url": "https://www.opentix.life/event/2117882828824227840"
   },
   {
     "id": "weiwuying-6a0e6fb8f2bf2c0008d547c9",
@@ -1505,7 +1263,7 @@
     "category": "theater",
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6ad7194d86975700089a4a7b?lang=zh"
+    "url": "https://www.opentix.life/event/2120010986401112065"
   },
   {
     "id": "weiwuying-6ae1eab67af9a800076602f5",
@@ -1525,7 +1283,7 @@
     "category": "theater",
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6ad720667a63f600077b8579?lang=zh"
+    "url": "https://www.opentix.life/event/2120024606565634049"
   },
   {
     "id": "weiwuying-6ae2ad24555c1b000867c869",
@@ -1562,7 +1320,17 @@
     "category": "theater",
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6ad963ad555c1b000863156b?lang=zh"
+    "url": "https://www.opentix.life/event/2119722134317613056"
+  },
+  {
+    "id": "weiwuying-6b0937a90beb6bb0c8b2eb82",
+    "title": "米特動物樂園《表演廳的秘密》",
+    "start": "2027-06-19",
+    "end": "2027-06-20",
+    "category": "theater",
+    "venue": "衛武營國家藝術文化中心",
+    "city": "Kaohsiung",
+    "url": "https://www.opentix.life/event/2120702248397545473"
   },
   {
     "id": "weiwuying-6ae2b6b8555c1b000867c9e9",
