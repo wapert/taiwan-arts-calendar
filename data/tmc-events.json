@@ -10,53 +10,6 @@
     "url": "https://www.tmc.taipei/tw/blog/show/TMC-Permanent-Exhibition"
   },
   {
-    "id": "tmc-TMC-Academy-of-Concerts2026-2nd",
-    "title": "2026 第二屆北流演唱會學院 — Make it Live！",
-    "start": "2026-06-28",
-    "end": "2026-12-04",
-    "category": "pop",
-    "venue": "臺北流行音樂中心・產業區",
-    "city": "Taipei",
-    "url": "https://www.tmc.taipei/tw/blog/show/TMC-Academy-of-Concerts2026-2nd"
-  },
-  {
-    "id": "tmc-ProdigyOfTheGeneration",
-    "title": "《音樂怪博士 - 陳志遠特展》線上特展",
-    "start": "2026-10-01",
-    "end": "2027-09-23",
-    "category": "exhibition",
-    "venue": "臺北流行音樂中心・其他",
-    "city": "Taipei",
-    "url": "https://www.tmc.taipei/tw/blog/show/ProdigyOfTheGeneration"
-  },
-  {
-    "id": "tmc-TMC-Academy-of-Concerts2nd",
-    "title": "第二屆北流演唱會學院成果展演《那狠會》",
-    "start": "2026-12-04",
-    "category": "pop",
-    "venue": "臺北流行音樂中心・其他",
-    "city": "Taipei",
-    "url": "https://www.tmc.taipei/tw/blog/show/TMC-Academy-of-Concerts2nd"
-  },
-  {
-    "id": "tmc-2026TMCGoldenVoiceContestConcert",
-    "title": "2026北流金舞台 圓夢大歌廳",
-    "start": "2026-12-05",
-    "category": "pop",
-    "venue": "臺北流行音樂中心・其他",
-    "city": "Taipei",
-    "url": "https://www.tmc.taipei/tw/blog/show/2026TMCGoldenVoiceContestConcert"
-  },
-  {
-    "id": "tmc-jannabi2026",
-    "title": "JANNABI 2026 ASIA TOUR FINAL ＜SWEAT & STARDUST ＞ IN TAIPEI",
-    "start": "2026-12-05",
-    "category": "pop",
-    "venue": "臺北流行音樂中心・表演廳",
-    "city": "Taipei",
-    "url": "https://www.tmc.taipei/tw/blog/show/jannabi2026"
-  },
-  {
     "id": "tmc-K21",
     "title": "《K21》顏社二十一週年演唱會",
     "start": "2026-12-12",
@@ -111,5 +64,42 @@
     "venue": "臺北流行音樂中心・表演廳",
     "city": "Taipei",
     "url": "https://www.tmc.taipei/tw/blog/show/TIZZYBAC20"
+  },
+  {
+    "id": "tmc-tiger2027",
+    "title": "《現在那邊是幾點》黃小琥2027巡迴演唱會",
+    "start": "2027-02-27",
+    "category": "pop",
+    "venue": "臺北流行音樂中心・表演廳",
+    "city": "Taipei",
+    "url": "https://www.tmc.taipei/tw/blog/show/tiger2027"
+  },
+  {
+    "id": "tmc-GLAY2027Taipei",
+    "title": "GLAY Taipei LIVE 2027 “EXOFIRE”",
+    "start": "2027-03-06",
+    "end": "2027-03-07",
+    "category": "pop",
+    "venue": "臺北流行音樂中心・表演廳",
+    "city": "Taipei",
+    "url": "https://www.tmc.taipei/tw/blog/show/GLAY2027Taipei"
+  },
+  {
+    "id": "tmc-WendyWander2026",
+    "title": "THE HOUSE OF 溫蒂漫步 Wendy Wander 2026-2027 ASIA TOUR IN TAIPEI",
+    "start": "2027-03-27",
+    "category": "pop",
+    "venue": "臺北流行音樂中心・表演廳",
+    "city": "Taipei",
+    "url": "https://www.tmc.taipei/tw/blog/show/WendyWander2026"
+  },
+  {
+    "id": "tmc-MJ",
+    "title": "百老匯音樂劇《MJ 麥可・傑克森》 MJ THE MICHAEL JACKSON MUSICAL",
+    "start": "2027-04-23",
+    "category": "theater",
+    "venue": "臺北流行音樂中心・表演廳",
+    "city": "Taipei",
+    "url": "https://www.tmc.taipei/tw/blog/show/MJ"
   }
 ]

@@ -1,197 +1,5 @@
 [
   {
-    "id": "weiwuying-6a86abc536422a0008300599",
-    "title": "《和鳴In Harmony》2026屏東大學音樂學系教授聯合音樂會",
-    "start": "2026-11-30",
-    "category": "classical",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2067130607362113536"
-  },
-  {
-    "id": "weiwuying-6aed326291fe510007c89e14",
-    "title": "新舞季-【跨】",
-    "start": "2026-12-01",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2115725749120221185"
-  },
-  {
-    "id": "weiwuying-6abc62b58979e70007fafa39",
-    "title": "《璀璨62》台南應用科技大學音樂系教師校慶音樂會",
-    "start": "2026-12-01",
-    "category": "classical",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2105226901385277441"
-  },
-  {
-    "id": "weiwuying-6a630c818c41390007d650be",
-    "title": "《律動薩克斯風－從經典到無限》",
-    "start": "2026-12-01",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2112365012388167680"
-  },
-  {
-    "id": "weiwuying-6abb1a9386975700088b9eb8",
-    "title": "《星際效應》電影音樂會",
-    "start": "2026-12-02",
-    "category": "classical",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://ticket.mna.com.tw/UTK0201_?PRODUCT_ID=P1FZYU6O"
-  },
-  {
-    "id": "weiwuying-6a0e68bff2bf2c0008d546f0",
-    "title": "2026【武營來跳舞】7-12月",
-    "start": "2026-07-01",
-    "end": "2026-12-02",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6a0e68bff2bf2c0008d546f0?lang=zh"
-  },
-  {
-    "id": "weiwuying-6aa0be9d86975700087e77de",
-    "title": "《2026蕾蒂合唱團年度音樂會》",
-    "start": "2026-12-02",
-    "category": "classical",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1EWB2W4"
-  },
-  {
-    "id": "weiwuying-6a7929ddb1b5840007664a35",
-    "title": "《璀璨星光讓愛起飛-2026星光合唱團35週年慶》",
-    "start": "2026-12-02",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1FDODMR"
-  },
-  {
-    "id": "weiwuying-6a61e1584faa6f00075488ab",
-    "title": "《2026高醫聲樂社冬季音樂會》",
-    "start": "2026-12-03",
-    "category": "classical",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I4GC7W"
-  },
-  {
-    "id": "weiwuying-6a793309b1b5840007664c94",
-    "title": "《韶光八秩──臺師大音樂系創系80週年音樂會》",
-    "start": "2026-12-04",
-    "category": "classical",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2087079903211335680"
-  },
-  {
-    "id": "weiwuying-6a6aea30ef008b00072bcace",
-    "title": "《聽聽 彈談XX～至尊巴赫：舞韻》",
-    "start": "2026-12-04",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2043639453032493057"
-  },
-  {
-    "id": "weiwuying-6a7d395452d0a20008f5363c",
-    "title": "2026 SMIMC 聖誕主題營 高雄場",
-    "start": "2026-12-05",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6a7d395452d0a20008f5363c?lang=zh"
-  },
-  {
-    "id": "weiwuying-6a8cee609199ab0008a1c84e",
-    "title": "米特動物樂園《Do Re Mi 喜咧兜？》",
-    "start": "2026-12-05",
-    "end": "2026-12-06",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2083124898860347393"
-  },
-  {
-    "id": "weiwuying-6a62fc168c41390007d64d3b",
-    "title": "《小豬探3「小露營大驚奇」》",
-    "start": "2026-12-05",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://tixfun.com/UTK0201_?PRODUCT_ID=Q02018JB"
-  },
-  {
-    "id": "weiwuying-6a912e7878a998000804a4e8",
-    "title": "【講座】《唐・喬萬尼》的多重宇宙——帶著喜劇面具的黑暗預言",
-    "start": "2026-12-05",
-    "category": "workshop",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6a912e7878a998000804a4e8?lang=zh"
-  },
-  {
-    "id": "weiwuying-69dd9d86c3aa6c0007ef8992",
-    "title": "《溯音‧續章》許常惠逝世二十五週年紀念音樂會",
-    "start": "2026-12-05",
-    "category": "classical",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2084948759163445249"
-  },
-  {
-    "id": "weiwuying-6b091b715373604a97aa5bf7",
-    "title": "衛武營黃昏市集—遇見冬日「聖誕夢」",
-    "start": "2026-11-28",
-    "end": "2026-12-27",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6b091b715373604a97aa5bf7?lang=zh"
-  },
-  {
-    "id": "weiwuying-6ab0f1348979e70007f53bab",
-    "title": "微⾏星合唱團2026年度公演 《歌世界・世界歌》",
-    "start": "2026-12-05",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2098234560547303425"
-  },
-  {
-    "id": "weiwuying-6a7434cf3b3595000887d304",
-    "title": "【樹洞耳機電影院】旺卡",
-    "start": "2026-12-05",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6a7434cf3b3595000887d304?lang=zh"
-  },
-  {
-    "id": "weiwuying-6a794c430f7b120008c76f21",
-    "title": "《創世之聲》",
-    "start": "2026-12-06",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2089278164781281281"
-  },
-  {
-    "id": "weiwuying-698017666d11ed00072e6dfb",
-    "title": "巴洛克獨奏家樂團《倫敦巴赫》",
-    "start": "2026-12-06",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2010907685806804993"
-  },
-  {
     "id": "weiwuying-6ab22ac88979e70007f65dda",
     "title": "《再創巔峰》",
     "start": "2026-12-07",
@@ -263,6 +71,16 @@
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
     "url": "https://www.opentix.life/event/2085264572835840001"
+  },
+  {
+    "id": "weiwuying-6b091b715373604a97aa5bf7",
+    "title": "衛武營黃昏市集—遇見冬日「聖誕夢」",
+    "start": "2026-11-28",
+    "end": "2026-12-27",
+    "category": "theater",
+    "venue": "衛武營國家藝術文化中心",
+    "city": "Kaohsiung",
+    "url": "https://www.npac-weiwuying.org/programs/6b091b715373604a97aa5bf7?lang=zh"
   },
   {
     "id": "weiwuying-6ab0da798697570008853e87",
@@ -657,7 +475,17 @@
     "category": "theater",
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6ab0eecf8697570008854275?lang=zh"
+    "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1I73209"
+  },
+  {
+    "id": "weiwuying-6b0f83d60beb6b9753b50f5d",
+    "title": "2027【武營來跳舞】1-6月",
+    "start": "2027-01-06",
+    "end": "2027-06-02",
+    "category": "theater",
+    "venue": "衛武營國家藝術文化中心",
+    "city": "Kaohsiung",
+    "url": "https://www.npac-weiwuying.org/programs/6b0f83d60beb6b9753b50f5d?lang=zh"
   },
   {
     "id": "weiwuying-6aa0c23586975700087e784e",
@@ -703,6 +531,16 @@
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
     "url": "https://www.opentix.life/event/2079143354259632129"
+  },
+  {
+    "id": "weiwuying-6b12536f7f758b64f1a22bc9",
+    "title": "【講座】愛的集體創作技巧：Emma RICE《崔斯坦與伊索德》的導演美學",
+    "start": "2027-01-09",
+    "end": "2027-01-16",
+    "category": "workshop",
+    "venue": "衛武營國家藝術文化中心",
+    "city": "Kaohsiung",
+    "url": "https://www.npac-weiwuying.org/programs/6b12536f7f758b64f1a22bc9?lang=zh"
   },
   {
     "id": "weiwuying-6ae40523555c1b000868e489",
@@ -794,6 +632,16 @@
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
     "url": "https://www.opentix.life/event/2087515566622605313"
+  },
+  {
+    "id": "weiwuying-6b06a011d9614e0fb9f93bc5",
+    "title": "《2027國際大師鋼琴藝術節明日之星音樂會暨選拔賽》",
+    "start": "2027-01-31",
+    "end": "2027-02-01",
+    "category": "classical",
+    "venue": "衛武營國家藝術文化中心",
+    "city": "Kaohsiung",
+    "url": "https://www.opentix.life/event/2112393151347453953"
   },
   {
     "id": "weiwuying-6aa0c4e48979e70007eaceaa",
@@ -897,7 +745,7 @@
   },
   {
     "id": "weiwuying-6b08e9a95373606a8aaa5336",
-    "title": "阿喀郎汗．舞團—當代舞工作坊",
+    "title": "阿喀郎．汗舞團—當代舞工作坊",
     "start": "2027-02-17",
     "category": "workshop",
     "venue": "衛武營國家藝術文化中心",
@@ -1053,6 +901,15 @@
     "url": "https://www.opentix.life/event/2112827249197789184"
   },
   {
+    "id": "weiwuying-6b06a434d511f874f8283bfd",
+    "title": "《2027鹿鳴弦耕古琴音樂會》",
+    "start": "2027-03-06",
+    "category": "classical",
+    "venue": "衛武營國家藝術文化中心",
+    "city": "Kaohsiung",
+    "url": "https://www.opentix.life/event/2109478593695903745"
+  },
+  {
     "id": "weiwuying-6aed3d9b91fe510007c8a07d",
     "title": "《職男人生3-達成激笑》",
     "start": "2027-03-06",
@@ -1070,6 +927,15 @@
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
     "url": "https://www.opentix.life/event/2078482062961602561"
+  },
+  {
+    "id": "weiwuying-6b06936bd511f85c1428388d",
+    "title": "Frieren：Beyond Journey’s End Film Concert",
+    "start": "2027-03-13",
+    "category": "theater",
+    "venue": "衛武營國家藝術文化中心",
+    "city": "Kaohsiung",
+    "url": "https://ticket.ibon.com.tw/ActivityInfo/Details/40089"
   },
   {
     "id": "weiwuying-6abf0f417a63f600076e676e",
@@ -1127,6 +993,24 @@
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
     "url": "https://www.opentix.life/event/2119694334019719169"
+  },
+  {
+    "id": "weiwuying-6b068a3bd511f8ce9328366f",
+    "title": "《東西交匯：義式風華的跨國對話》",
+    "start": "2027-04-04",
+    "category": "theater",
+    "venue": "衛武營國家藝術文化中心",
+    "city": "Kaohsiung",
+    "url": "https://www.npac-weiwuying.org/programs/6b068a3bd511f8ce9328366f?lang=zh"
+  },
+  {
+    "id": "weiwuying-6b068638d9614e8814f936a4",
+    "title": "《神話交響管樂團第十三季音樂會-戀戀法蘭西》",
+    "start": "2027-04-05",
+    "category": "classical",
+    "venue": "衛武營國家藝術文化中心",
+    "city": "Kaohsiung",
+    "url": "https://www.npac-weiwuying.org/programs/6b068638d9614e8814f936a4?lang=zh"
   },
   {
     "id": "weiwuying-6abf61fa86975700088d6935",

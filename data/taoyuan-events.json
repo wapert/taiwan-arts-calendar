@@ -1,5 +1,14 @@
 [
   {
+    "id": "taoyuan-2024029",
+    "title": "回到當下的藝術——禪繞的靜心旅程」展覽",
+    "start": "2026-12-09",
+    "category": "exhibition",
+    "venue": "桃園市文化局",
+    "city": "Taoyuan",
+    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=2024029"
+  },
+  {
     "id": "taoyuan-2004561",
     "title": "全球菁英藝術畫院-藝海寰宇：全球菁英創作交流展",
     "start": "2027-01-02",
@@ -16,33 +25,6 @@
     "venue": "桃園市文化局",
     "city": "Taoyuan",
     "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1999473"
-  },
-  {
-    "id": "taoyuan-1998982",
-    "title": "2026富岡鐵道藝術生活節「即將抵達—富岡」",
-    "start": "2026-12-05",
-    "category": "exhibition",
-    "venue": "桃園市文化局",
-    "city": "Taoyuan",
-    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1998982"
-  },
-  {
-    "id": "taoyuan-1998929",
-    "title": "「流動的空間—2026水彩的可能桃園水彩藝術展」",
-    "start": "2026-12-04",
-    "category": "exhibition",
-    "venue": "桃園市文化局",
-    "city": "Taoyuan",
-    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1998929"
-  },
-  {
-    "id": "taoyuan-1998804",
-    "title": "桃園市立桃園高級中等學校第32屆畢業舞展《UNFOLD•盛放》",
-    "start": "2026-12-04",
-    "category": "exhibition",
-    "venue": "桃園市文化局",
-    "city": "Taoyuan",
-    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1998804"
   },
   {
     "id": "taoyuan-1988775",
@@ -90,15 +72,6 @@
     "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1988761"
   },
   {
-    "id": "taoyuan-1983190",
-    "title": "2026桃園藝術巡演楊梅場－FOCASA馬戲團《馬戲探險家》馬戲表演",
-    "start": "2026-12-05",
-    "category": "exhibition",
-    "venue": "桃園市文化局",
-    "city": "Taoyuan",
-    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1983190"
-  },
-  {
     "id": "taoyuan-1935342",
     "title": "桃園交響管樂團《趣玩樂囉》",
     "start": "2026-12-20",
@@ -108,12 +81,21 @@
     "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1935342"
   },
   {
-    "id": "taoyuan-1908742",
-    "title": "漫響室內樂團《生氣王子》親子繪本音樂會",
-    "start": "2026-12-06",
-    "category": "classical",
+    "id": "taoyuan-1863287",
+    "title": "會演是英雄2之 《英雄所賤略同— Hero Emotion》",
+    "start": "2026-12-26",
+    "category": "exhibition",
     "venue": "桃園市文化局",
     "city": "Taoyuan",
-    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1908742"
+    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1863287"
+  },
+  {
+    "id": "taoyuan-1863284",
+    "title": "【本節目適用文化幣青年席位優惠】故事工廠 《婚禮上的小抄》",
+    "start": "2026-12-19",
+    "category": "exhibition",
+    "venue": "桃園市文化局",
+    "city": "Taoyuan",
+    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1863284"
   }
 ]
