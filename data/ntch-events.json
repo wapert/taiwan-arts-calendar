@@ -1,149 +1,5 @@
 [
   {
-    "id": "ntch-29223",
-    "title": "2026年陳盈伶與朋友們的音樂會-藝海無涯且悠遊",
-    "start": "2026-12-07",
-    "category": "classical",
-    "venue": "國家兩廳院・演奏廳",
-    "city": "Taipei",
-    "url": "https://www.opentix.life/event/2111009830742409217"
-  },
-  {
-    "id": "ntch-29552",
-    "title": "靈性之光—青韵合唱團2026年",
-    "start": "2026-12-07",
-    "category": "classical",
-    "venue": "國家兩廳院・國家音樂廳",
-    "city": "Taipei",
-    "url": "https://www.opentix.life/event/2104779742909665281"
-  },
-  {
-    "id": "ntch-29253",
-    "title": "韶光八秩──臺師大音樂系創系80週年音樂會",
-    "start": "2026-12-08",
-    "category": "classical",
-    "venue": "國家兩廳院・國家音樂廳",
-    "city": "Taipei",
-    "url": "https://www.opentix.life/event/2087079903211335680"
-  },
-  {
-    "id": "ntch-29051",
-    "title": "小巨人絲竹室內樂系列【絲弦情 LXXIII】",
-    "start": "2026-12-09",
-    "category": "classical",
-    "venue": "國家兩廳院・演奏廳",
-    "city": "Taipei",
-    "url": "https://www.opentix.life/event/2096198561125683201"
-  },
-  {
-    "id": "ntch-29151",
-    "title": "2026新逸交響樂團年度公演Ⅳ 延續風沙中的愛",
-    "start": "2026-12-09",
-    "category": "classical",
-    "venue": "國家兩廳院・國家音樂廳",
-    "city": "Taipei",
-    "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1F8SPFR"
-  },
-  {
-    "id": "ntch-29068",
-    "title": "佳人的光影與旋律鋼琴三重奏音樂會",
-    "start": "2026-12-10",
-    "category": "classical",
-    "venue": "國家兩廳院・演奏廳",
-    "city": "Taipei",
-    "url": "https://www.opentix.life/event/2098321523546447873"
-  },
-  {
-    "id": "ntch-31156",
-    "title": "《光影與詩》馬利歐．凡薩戈、安德烈．古寧與NSO",
-    "start": "2026-12-10",
-    "category": "classical",
-    "venue": "國家兩廳院・國家音樂廳",
-    "city": "Taipei",
-    "url": "https://www.opentix.life/event/2071788709521534976"
-  },
-  {
-    "id": "ntch-26848",
-    "title": "【2026 TSO 首席指揮】里柏瑞契、安德佐夫斯基與TSO",
-    "start": "2026-12-11",
-    "category": "classical",
-    "venue": "國家兩廳院・國家音樂廳",
-    "city": "Taipei",
-    "url": "https://www.opentix.life/event/1992893712205377537"
-  },
-  {
-    "id": "ntch-29032",
-    "title": "2026胡志瑋長笛獨奏會",
-    "start": "2026-12-11",
-    "category": "classical",
-    "venue": "國家兩廳院・演奏廳",
-    "city": "Taipei",
-    "url": "https://www.opentix.life/event/2092166103181836289"
-  },
-  {
-    "id": "ntch-28848",
-    "title": "NTSO簡文彬，樫本大進與國臺交",
-    "start": "2026-12-12",
-    "category": "classical",
-    "venue": "國家兩廳院・國家音樂廳",
-    "city": "Taipei",
-    "url": "https://www.opentix.life/event/2079139102634627073"
-  },
-  {
-    "id": "ntch-31431",
-    "title": "NSO室內樂《舞動．新世紀》",
-    "start": "2026-12-12",
-    "category": "classical",
-    "venue": "國家兩廳院・演奏廳",
-    "city": "Taipei",
-    "url": "https://www.opentix.life/event/2074066887327637505"
-  },
-  {
-    "id": "ntch-31526",
-    "title": "維也納之聲—臺奧友誼慈善音樂會",
-    "start": "2026-12-12",
-    "category": "classical",
-    "venue": "國家兩廳院・國家音樂廳",
-    "city": "Taipei",
-    "url": "https://www.opentix.life/event/2118616720222826496"
-  },
-  {
-    "id": "ntch-28872",
-    "title": "【ESO 大師精選】烈聲與低語－梵志登與ESO",
-    "start": "2026-12-13",
-    "category": "classical",
-    "venue": "國家兩廳院・國家音樂廳",
-    "city": "Taipei",
-    "url": "https://www.opentix.life/event/2102976712891215872"
-  },
-  {
-    "id": "ntch-29490",
-    "title": "納莫拉澤2026鋼琴獨奏會",
-    "start": "2026-12-13",
-    "category": "classical",
-    "venue": "國家兩廳院・演奏廳",
-    "city": "Taipei",
-    "url": "https://www.opentix.life/event/2095048717894885376"
-  },
-  {
-    "id": "ntch-28885",
-    "title": "林佳鋐2026鋼琴獨奏會",
-    "start": "2026-12-13",
-    "category": "classical",
-    "venue": "國家兩廳院・國家音樂廳",
-    "city": "Taipei",
-    "url": "https://www.opentix.life/event/2107375075751231488"
-  },
-  {
-    "id": "ntch-29538",
-    "title": "絕美蕭邦 ～ 林瑋祺2026鋼琴獨奏會",
-    "start": "2026-12-13",
-    "category": "classical",
-    "venue": "國家兩廳院・演奏廳",
-    "city": "Taipei",
-    "url": "https://www.opentix.life/event/2093894064069353473"
-  },
-  {
     "id": "ntch-29352",
     "title": "光之境-吳思潔、林灝維&台北愛樂",
     "start": "2026-12-14",
@@ -855,7 +711,7 @@
   },
   {
     "id": "ntch-31554",
-    "title": "大師系列 — 席夫：未竟之路 — 賦格的藝術",
+    "title": "大師系列 — 未竟之路：席夫與賦格的藝術",
     "start": "2027-02-04",
     "category": "classical",
     "venue": "國家兩廳院・國家音樂廳",
@@ -897,6 +753,25 @@
     "venue": "國家兩廳院・演奏廳",
     "city": "Taipei",
     "url": "https://www.opentix.life/event/2109856372308971521"
+  },
+  {
+    "id": "ntch-30546",
+    "title": "2027中華國樂團新年音樂會",
+    "start": "2027-02-15",
+    "category": "classical",
+    "venue": "國家兩廳院・國家音樂廳",
+    "city": "Taipei",
+    "url": "https://npac-ntch.org/zh/programs/30546"
+  },
+  {
+    "id": "ntch-30521",
+    "title": "北德廣播易北愛樂樂團",
+    "start": "2027-02-17",
+    "end": "2027-02-18",
+    "category": "classical",
+    "venue": "國家兩廳院・國家音樂廳",
+    "city": "Taipei",
+    "url": "https://www.opentix.life/search/%E9%A5%97%E5%AE%B4%20%E2%80%94%20%E5%8C%97%E5%BE%B7%E5%BB%A3%E6%92%AD%E6%98%93%E5%8C%97%E6%84%9B%E6%A8%82%E6%A8%82%E5%9C%98/DEFAULT?type=programs"
   },
   {
     "id": "ntch-30698",
@@ -1111,6 +986,15 @@
     "url": "https://www.opentix.life/event/2107079727252262913/511B1"
   },
   {
+    "id": "ntch-30571",
+    "title": "謝列波夫鋼琴獨奏會─葛令卡如是說",
+    "start": "2027-03-31",
+    "category": "classical",
+    "venue": "國家兩廳院・國家音樂廳",
+    "city": "Taipei",
+    "url": "https://www.opentix.life/event/2123370535141773313"
+  },
+  {
     "id": "ntch-30278",
     "title": "2027TIFA 四把椅子劇團《三月的某五天》",
     "start": "2027-04-03",
@@ -1129,6 +1013,15 @@
     "venue": "國家兩廳院・國家戲劇院",
     "city": "Taipei",
     "url": "https://www.opentix.life/event/2105219043780358144"
+  },
+  {
+    "id": "ntch-30757",
+    "title": "【2027 TSO 大師系列】殷巴爾、比爾曼與TSO",
+    "start": "2027-04-14",
+    "category": "classical",
+    "venue": "國家兩廳院・國家音樂廳",
+    "city": "Taipei",
+    "url": "https://www.opentix.life/event/2125154613187727361"
   },
   {
     "id": "ntch-30296",
@@ -1169,6 +1062,15 @@
     "venue": "國家兩廳院・實驗劇場",
     "city": "Taipei",
     "url": "https://www.opentix.life/event/2105511866302377985"
+  },
+  {
+    "id": "ntch-30759",
+    "title": "【2027 TSO 大師系列】殷巴爾與TSO之馬勒第四號",
+    "start": "2027-04-23",
+    "category": "classical",
+    "venue": "國家兩廳院・國家音樂廳",
+    "city": "Taipei",
+    "url": "https://www.opentix.life/event/2125427284867649536"
   },
   {
     "id": "ntch-31291",
@@ -1245,6 +1147,15 @@
     "url": "https://www.opentix.life/event/2105216518364864513"
   },
   {
+    "id": "ntch-30760",
+    "title": "【2027 TSO 大師系列】殷巴爾與TSO之馬勒第三號",
+    "start": "2027-05-07",
+    "category": "classical",
+    "venue": "國家兩廳院・國家音樂廳",
+    "city": "Taipei",
+    "url": "https://www.opentix.life/event/2125443920689467393"
+  },
+  {
     "id": "ntch-31485",
     "title": "2027 歐洲日系列音樂會 – NSO《貝多芬與魏德曼》",
     "start": "2027-05-08",
@@ -1307,5 +1218,14 @@
     "venue": "國家兩廳院・國家音樂廳",
     "city": "Taipei",
     "url": "https://www.opentix.life/event/2113244668429352961"
+  },
+  {
+    "id": "ntch-30763",
+    "title": "【2027 TSO 首席指揮】里柏瑞契與TSO之曼修靈安魂曲臺灣首演",
+    "start": "2027-05-28",
+    "category": "classical",
+    "venue": "國家兩廳院・國家音樂廳",
+    "city": "Taipei",
+    "url": "https://www.opentix.life/event/2125498826546151425"
   }
 ]

@@ -1,143 +1,5 @@
 [
   {
-    "id": "weiwuying-6ab22ac88979e70007f65dda",
-    "title": "《再創巔峰》",
-    "start": "2026-12-07",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2099766707927355393"
-  },
-  {
-    "id": "weiwuying-6acef4ed8697570008960193",
-    "title": "《微風往事 歲月如歌》",
-    "start": "2026-12-08",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1GUS4PQ"
-  },
-  {
-    "id": "weiwuying-6a79351bb1b5840007664d35",
-    "title": "《2026就是愛管：預言者的號角-戰爭和救贖的交織》",
-    "start": "2026-12-09",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2105249874267750401"
-  },
-  {
-    "id": "weiwuying-69afb5dff1151f0007a5cdfa",
-    "title": "【衛武營小時光】茱蒂口琴樂團《跟著口琴去旅行》",
-    "start": "2026-12-09",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2043960193015562241"
-  },
-  {
-    "id": "weiwuying-6abc69298979e70007fafbb1",
-    "title": "《高雄港合唱團、基隆港合唱團聯合音樂會》",
-    "start": "2026-12-10",
-    "category": "classical",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://ticket.com.tw/application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1G6H7IA"
-  },
-  {
-    "id": "weiwuying-6a94fc8709ea090008f268d5",
-    "title": "《縱貫線嘉年華》ABO Fusion弦樂四重奏的黑白狂想",
-    "start": "2026-12-11",
-    "category": "classical",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2092148722984304640"
-  },
-  {
-    "id": "weiwuying-6a793128b1b5840007664bdd",
-    "title": "《烈聲與低語—梵志登與ESO》",
-    "start": "2026-12-11",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2102976712891215872"
-  },
-  {
-    "id": "weiwuying-6a792e31d9f99a000814f5d4",
-    "title": "《南都幽靈夜譚》",
-    "start": "2026-12-12",
-    "end": "2026-12-13",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2085264572835840001"
-  },
-  {
-    "id": "weiwuying-6b091b715373604a97aa5bf7",
-    "title": "衛武營黃昏市集—遇見冬日「聖誕夢」",
-    "start": "2026-11-28",
-    "end": "2026-12-27",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.npac-weiwuying.org/programs/6b091b715373604a97aa5bf7?lang=zh"
-  },
-  {
-    "id": "weiwuying-6ab0da798697570008853e87",
-    "title": "《海象莫雷的漂流日誌》親子音樂劇",
-    "start": "2026-12-12",
-    "end": "2026-12-13",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2087017782302437377"
-  },
-  {
-    "id": "weiwuying-6aa0b8e08979e70007eacbf2",
-    "title": "《納莫拉澤2026鋼琴獨奏會》",
-    "start": "2026-12-12",
-    "category": "classical",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2095048717894885376"
-  },
-  {
-    "id": "weiwuying-6a72defdb9145f0007d60354",
-    "title": "《終章 Finale》2026 東京佼成管樂團音樂會台灣站",
-    "start": "2026-12-12",
-    "category": "classical",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://ticket.sight-music.com/Event/Page/c48c77db93bb5c231c66e39a50812782"
-  },
-  {
-    "id": "weiwuying-6abc6c5486975700088bed4d",
-    "title": "《鄞蔚婷2026鋼琴獨奏會》",
-    "start": "2026-12-13",
-    "category": "classical",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2102234971316461569"
-  },
-  {
-    "id": "weiwuying-6a793df4b1b5840007664f2a",
-    "title": "高雄市管樂團《聲動不朽》經典音樂劇選粹",
-    "start": "2026-12-13",
-    "category": "classical",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2083161007938134017"
-  },
-  {
-    "id": "weiwuying-6a86b7a39199ab00089d9c91",
-    "title": "《人聲之書：合唱的藝術時光》",
-    "start": "2026-12-14",
-    "category": "theater",
-    "venue": "衛武營國家藝術文化中心",
-    "city": "Kaohsiung",
-    "url": "https://www.opentix.life/event/2117526901913120769"
-  },
-  {
     "id": "weiwuying-6a7938f8d9f99a000814f8b6",
     "title": "《交響樂的天空 XII 【琴的魔手】》",
     "start": "2026-12-15",
@@ -201,6 +63,16 @@
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
     "url": "https://www.opentix.life/event/2105624453117001729"
+  },
+  {
+    "id": "weiwuying-6b091b715373604a97aa5bf7",
+    "title": "衛武營黃昏市集—遇見冬日「聖誕夢」",
+    "start": "2026-11-28",
+    "end": "2026-12-27",
+    "category": "theater",
+    "venue": "衛武營國家藝術文化中心",
+    "city": "Kaohsiung",
+    "url": "https://www.npac-weiwuying.org/programs/6b091b715373604a97aa5bf7?lang=zh"
   },
   {
     "id": "weiwuying-6abc70eb86975700088bedef",
@@ -268,7 +140,7 @@
   },
   {
     "id": "weiwuying-6aa0d5ec8979e70007ead1ab",
-    "title": "《潘昱同鋼琴獨奏會》",
+    "title": "「節目異動」《潘昱同鋼琴獨奏會》",
     "start": "2026-12-23",
     "category": "classical",
     "venue": "衛武營國家藝術文化中心",
@@ -616,6 +488,16 @@
     "url": "https://www.opentix.life/event/2089559719403778048"
   },
   {
+    "id": "weiwuying-6b19050a5280d1944e5ecd92",
+    "title": "2026 賦格【小小音樂大師課】高雄場",
+    "start": "2026-12-12",
+    "end": "2027-02-13",
+    "category": "classical",
+    "venue": "衛武營國家藝術文化中心",
+    "city": "Kaohsiung",
+    "url": "https://www.npac-weiwuying.org/programs/6b19050a5280d1944e5ecd92?lang=zh"
+  },
+  {
     "id": "weiwuying-6ac4b7947a63f600077248d9",
     "title": "狂美《璀璨經典百老匯》交響音樂會",
     "start": "2027-01-30",
@@ -736,7 +618,7 @@
   },
   {
     "id": "weiwuying-6b07e1c1d511f86f73287776",
-    "title": "阿喀郎汗．舞團—印度古典舞工作坊",
+    "title": "阿喀郎．汗舞團—印度古典舞工作坊",
     "start": "2027-02-17",
     "category": "classical",
     "venue": "衛武營國家藝術文化中心",
@@ -815,6 +697,15 @@
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
     "url": "https://www.npac-weiwuying.org/programs/6aceff587a63f60007772ee6?lang=zh"
+  },
+  {
+    "id": "weiwuying-6b06a239d9614efcb6f93c4f",
+    "title": "《菲律賓男聲重唱團2027台灣音樂會》",
+    "start": "2027-02-23",
+    "category": "classical",
+    "venue": "衛武營國家藝術文化中心",
+    "city": "Kaohsiung",
+    "url": "https://www.npac-weiwuying.org/programs/6b06a239d9614efcb6f93c4f?lang=zh"
   },
   {
     "id": "weiwuying-6aec3e4f91fe510007c86cf1",
@@ -976,6 +867,15 @@
     "url": "https://www.npac-weiwuying.org/programs/6ae1e1a4555c1b000866caa7?lang=zh"
   },
   {
+    "id": "weiwuying-6af576f080a8cc6250b98412",
+    "title": "2027朱宗慶打擊樂團第一季音樂會《聲之所向：穿越時光的脈動》",
+    "start": "2027-03-19",
+    "category": "classical",
+    "venue": "衛武營國家藝術文化中心",
+    "city": "Kaohsiung",
+    "url": "https://www.npac-weiwuying.org/programs/6af576f080a8cc6250b98412?lang=zh"
+  },
+  {
     "id": "weiwuying-6a7968b7ff50b500072e30ee",
     "title": "《NTSO吳曜宇，斯特凡．席利與國臺交》",
     "start": "2027-03-26",
@@ -1056,6 +956,16 @@
     "venue": "衛武營國家藝術文化中心",
     "city": "Kaohsiung",
     "url": "https://www.opentix.life/event/2118669938280157185"
+  },
+  {
+    "id": "weiwuying-6b1a1aa95280d136f095a95e",
+    "title": "台新銀行冠名贊助 2027百老匯經典音樂劇《芝加哥》",
+    "start": "2027-04-14",
+    "end": "2027-04-18",
+    "category": "theater",
+    "venue": "衛武營國家藝術文化中心",
+    "city": "Kaohsiung",
+    "url": "https://tickets.udnfunlife.com/Application/UTK02/UTK0201_.aspx?PRODUCT_ID=P1JABKFH"
   },
   {
     "id": "weiwuying-6ac34ac87a63f6000771f991",
@@ -1218,7 +1128,7 @@
   },
   {
     "id": "weiwuying-6ae2b6b8555c1b000867c9e9",
-    "title": "一粒萬倍製作《一粒萬倍 A SEED 愛媛的女神與五穀豐穰的物語》",
+    "title": "一粒萬倍製作《一粒萬倍 A SEED ～五穀豐收與女神的故事～》",
     "start": "2027-06-19",
     "end": "2027-06-20",
     "category": "theater",

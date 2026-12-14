@@ -1,92 +1,83 @@
 [
   {
-    "id": "legacy-3364",
-    "title": "2027 吳申梅「BE WiTH YOU」Legacy演唱會",
+    "id": "legacy-3374",
+    "title": "2027 JUNG HAE IN FAN MEETING 'Meet Me There' IN TAIPEI",
+    "start": "2027-02-21",
+    "category": "pop",
+    "venue": "Legacy TERA",
+    "city": "Taipei",
+    "url": "https://www.legacy.com.tw/article/page/great/3374"
+  },
+  {
+    "id": "legacy-3373",
+    "title": "【阿嘟之夜聯歡派對】最終加場-最後一夜Crazy Adu Night-One Last Time",
+    "start": "2027-01-10",
+    "category": "pop",
+    "venue": "Legacy TERA",
+    "city": "Taipei",
+    "url": "https://www.legacy.com.tw/article/page/great/3373"
+  },
+  {
+    "id": "legacy-3372",
+    "title": "【阿嘟之夜聯歡派對】最終加場-最後一夜Crazy Adu Night-One Last Time",
+    "start": "2027-01-09",
+    "category": "pop",
+    "venue": "Legacy TERA",
+    "city": "Taipei",
+    "url": "https://www.legacy.com.tw/article/page/great/3372"
+  },
+  {
+    "id": "legacy-3370",
+    "title": "2027 熱NOW忘年會-台北場",
     "start": "2027-01-22",
     "category": "pop",
-    "venue": "Taipei Legacy傳記-華山1914創意文化園區 中5A館",
+    "venue": "Legacy mini @ amba",
     "city": "Taipei",
-    "url": "https://www.legacy.com.tw/article/page/taipei/3364"
+    "url": "https://www.legacy.com.tw/article/page/mini/3370"
   },
   {
-    "id": "legacy-3363",
-    "title": "2027 謝和弦《夠愛》20週年巡迴演唱會 R-chord Love Enough Live Tour 2027",
-    "start": "2027-03-14",
-    "category": "pop",
-    "venue": "Legacy Taichung 音樂展演空間",
-    "city": "Taichung",
-    "url": "https://www.legacy.com.tw/article/page/taichung/3363"
-  },
-  {
-    "id": "legacy-3362",
-    "title": "2027 謝和弦《夠愛》20週年巡迴演唱會 R-chord Love Enough Live Tour 2027",
-    "start": "2027-02-13",
-    "category": "pop",
-    "venue": "Legacy Taipei 傳 音樂展演空間",
-    "city": "Taipei",
-    "url": "https://www.legacy.com.tw/article/page/taipei/3362"
-  },
-  {
-    "id": "legacy-3361",
-    "title": "老吾老以及人之老-台中站：88balaz、胖虎、來者何人",
-    "start": "2026-12-19",
-    "category": "pop",
-    "venue": "Legacy Taichung  傳音樂展演空間",
-    "city": "Taichung",
-    "url": "https://www.legacy.com.tw/article/page/taichung/3361"
-  },
-  {
-    "id": "legacy-3360",
-    "title": "Legacy Presents【往事微風】馬毓芬+于冠華《駿馬耀華》演唱會-台北限定場",
-    "start": "2027-01-31",
-    "category": "pop",
-    "venue": "Legacy Taipei 傳音樂展演空間",
-    "city": "Taipei",
-    "url": "https://www.legacy.com.tw/article/page/taipei/3360"
-  },
-  {
-    "id": "legacy-3359",
-    "title": "Legacy Presents【2026都市女聲】Haezee黃瑋昕《SOFT CHAOS 失序是種浪漫》-台中場",
-    "start": "2027-01-31",
-    "category": "pop",
-    "venue": "Legacy Taichung  傳音樂展演空間",
-    "city": "Taichung",
-    "url": "https://www.legacy.com.tw/article/page/taichung/3359"
-  },
-  {
-    "id": "legacy-3358",
-    "title": "Legacy Presents【2026都市女聲】Haezee黃瑋昕《SOFT CHAOS 失序是種浪漫》-台北場",
-    "start": "2027-01-29",
-    "category": "pop",
-    "venue": "Legacy Taipei 傳音樂展演空間",
-    "city": "Taipei",
-    "url": "https://www.legacy.com.tw/article/page/taipei/3358"
-  },
-  {
-    "id": "legacy-3357",
-    "title": "Legacy Presents【2026都市女聲】岑寧兒 & 張貝芝 《between you and me…》小巡演 - 台中站",
-    "start": "2027-01-16",
-    "category": "pop",
-    "venue": "Legacy Taichung  傳音樂展演空間",
-    "city": "Taichung",
-    "url": "https://www.legacy.com.tw/article/page/taichung/3357"
-  },
-  {
-    "id": "legacy-3356",
-    "title": "Legacy Presents【2026都市女聲】岑寧兒 & 張貝芝 《between you and me…》小巡演 - 台北站",
-    "start": "2027-01-15",
-    "category": "pop",
-    "venue": "Legacy Taipei 傳音樂展演空間",
-    "city": "Taipei",
-    "url": "https://www.legacy.com.tw/article/page/taipei/3356"
-  },
-  {
-    "id": "legacy-3355",
-    "title": "2026 The Next Big Thing 大團誕生（年終特別場）",
+    "id": "legacy-3369",
+    "title": "G蛋布丁《布丁的房間》演唱會",
     "start": "2026-12-18",
     "category": "pop",
-    "venue": "Legacy Taipei 傳音樂展演空間",
+    "venue": "Legacy mini @ amba",
     "city": "Taipei",
-    "url": "https://www.legacy.com.tw/article/page/taipei/3355"
+    "url": "https://www.legacy.com.tw/article/page/mini/3369"
+  },
+  {
+    "id": "legacy-3368",
+    "title": "【Damien Rice \"O' 25th Anniversary tour -Taipei】",
+    "start": "2027-03-03",
+    "category": "pop",
+    "venue": "Legacy TERA",
+    "city": "Taipei",
+    "url": "https://www.legacy.com.tw/article/page/great/3368"
+  },
+  {
+    "id": "legacy-3367",
+    "title": "FEniX《FOREST》 聖誕派對",
+    "start": "2026-12-24",
+    "category": "pop",
+    "venue": "Legacy TERA",
+    "city": "Taipei",
+    "url": "https://www.legacy.com.tw/article/page/great/3367"
+  },
+  {
+    "id": "legacy-3366",
+    "title": "馬思唯 MASIWEI - 樂透人生 2027 巡迴演唱會 – 台北站",
+    "start": "2027-02-18",
+    "category": "pop",
+    "venue": "Legacy TERA",
+    "city": "Taipei",
+    "url": "https://www.legacy.com.tw/article/page/great/3366"
+  },
+  {
+    "id": "legacy-3365",
+    "title": "馬思唯 MASIWEI - 樂透人生巡迴演唱會 Live in Taipei",
+    "start": "2027-02-17",
+    "category": "pop",
+    "venue": "Legacy TERA",
+    "city": "Taipei",
+    "url": "https://www.legacy.com.tw/article/page/great/3365"
   }
 ]

@@ -1,12 +1,75 @@
 [
   {
-    "id": "taoyuan-2024029",
-    "title": "回到當下的藝術——禪繞的靜心旅程」展覽",
-    "start": "2026-12-09",
+    "id": "taoyuan-2038641",
+    "title": "擊樂116年度音樂會",
+    "start": "2027-01-17",
+    "category": "classical",
+    "venue": "桃園市文化局",
+    "city": "Taoyuan",
+    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=2038641"
+  },
+  {
+    "id": "taoyuan-2032480",
+    "title": "假面騎士 X 卡邦無限THE LIVE IN TAIWAN 2027",
+    "start": "2027-01-09",
     "category": "exhibition",
     "venue": "桃園市文化局",
     "city": "Taoyuan",
-    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=2024029"
+    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=2032480"
+  },
+  {
+    "id": "taoyuan-2032479",
+    "title": "蔡珂宜Chloe Chua－2027亞洲巡迴音樂會台灣首演",
+    "start": "2027-01-10",
+    "category": "classical",
+    "venue": "桃園市文化局",
+    "city": "Taoyuan",
+    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=2032479"
+  },
+  {
+    "id": "taoyuan-2032477",
+    "title": "樂聚・新聲",
+    "start": "2027-01-31",
+    "category": "exhibition",
+    "venue": "桃園市文化局",
+    "city": "Taoyuan",
+    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=2032477"
+  },
+  {
+    "id": "taoyuan-2032475",
+    "title": "《滿城花事》桃園市國樂團2027臺灣歌劇",
+    "start": "2027-01-16",
+    "category": "opera",
+    "venue": "桃園市文化局",
+    "city": "Taoyuan",
+    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=2032475"
+  },
+  {
+    "id": "taoyuan-2032474",
+    "title": "桃園市內壢國中音樂班115學年度成果發表暨畢業音樂會",
+    "start": "2027-01-08",
+    "category": "classical",
+    "venue": "桃園市文化局",
+    "city": "Taoyuan",
+    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=2032474"
+  },
+  {
+    "id": "taoyuan-2032473",
+    "title": "因樂相遇-新明國中第33屆音樂班畢業音樂會",
+    "start": "2027-01-07",
+    "category": "classical",
+    "venue": "桃園市文化局",
+    "city": "Taoyuan",
+    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=2032473"
+  },
+  {
+    "id": "taoyuan-2032470",
+    "title": "平鎮國中115學年度第15屆藝才班畢業音樂會",
+    "start": "2027-01-06",
+    "category": "classical",
+    "venue": "桃園市文化局",
+    "city": "Taoyuan",
+    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=2032470"
   },
   {
     "id": "taoyuan-2004561",
@@ -18,15 +81,6 @@
     "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=2004561"
   },
   {
-    "id": "taoyuan-1999473",
-    "title": "鋒發韻流2026傅狷夫書畫學會會員聯展",
-    "start": "2026-12-09",
-    "category": "exhibition",
-    "venue": "桃園市文化局",
-    "city": "Taoyuan",
-    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1999473"
-  },
-  {
     "id": "taoyuan-1988775",
     "title": "八德國中第27屆美術班畢業成果展～START",
     "start": "2026-12-23",
@@ -34,24 +88,6 @@
     "venue": "桃園市文化局",
     "city": "Taoyuan",
     "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1988775"
-  },
-  {
-    "id": "taoyuan-1988774",
-    "title": "中壢國中第二十九屆美術班畢業展暨成果展",
-    "start": "2026-12-09",
-    "category": "exhibition",
-    "venue": "桃園市文化局",
-    "city": "Taoyuan",
-    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1988774"
-  },
-  {
-    "id": "taoyuan-1988767",
-    "title": "桃園市立自強國民中學第十五屆美術班畢業藝美展-「藝世界」",
-    "start": "2026-12-09",
-    "category": "exhibition",
-    "venue": "桃園市文化局",
-    "city": "Taoyuan",
-    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1988767"
   },
   {
     "id": "taoyuan-1988766",
@@ -70,32 +106,5 @@
     "venue": "桃園市文化局",
     "city": "Taoyuan",
     "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1988761"
-  },
-  {
-    "id": "taoyuan-1935342",
-    "title": "桃園交響管樂團《趣玩樂囉》",
-    "start": "2026-12-20",
-    "category": "classical",
-    "venue": "桃園市文化局",
-    "city": "Taoyuan",
-    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1935342"
-  },
-  {
-    "id": "taoyuan-1863287",
-    "title": "會演是英雄2之 《英雄所賤略同— Hero Emotion》",
-    "start": "2026-12-26",
-    "category": "exhibition",
-    "venue": "桃園市文化局",
-    "city": "Taoyuan",
-    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1863287"
-  },
-  {
-    "id": "taoyuan-1863284",
-    "title": "【本節目適用文化幣青年席位優惠】故事工廠 《婚禮上的小抄》",
-    "start": "2026-12-19",
-    "category": "exhibition",
-    "venue": "桃園市文化局",
-    "city": "Taoyuan",
-    "url": "https://culture.tycg.gov.tw/News_Content.aspx?n=11099&s=1863284"
   }
 ]
